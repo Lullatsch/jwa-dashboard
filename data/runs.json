@@ -1,5 +1,11 @@
 [
   {
+    "snapshot_folder": "2026-12-02_14-38-26",
+    "leaderboard_id": "735",
+    "captured_at": "2026-12-02T14:38:34.351767+00:00",
+    "label": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League"
+  },
+  {
     "snapshot_folder": "2026-12-01_07-55-50",
     "leaderboard_id": "735",
     "captured_at": "2026-12-01T07:55:57.573819+00:00",
@@ -292,11 +298,5 @@
     "leaderboard_id": "735",
     "captured_at": "2026-11-07T21:05:45.003866+00:00",
     "label": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League"
-  },
-  {
-    "snapshot_folder": "2026-11-07_20-50-49",
-    "leaderboard_id": "738",
-    "captured_at": "2026-11-07T20:50:55.997772+00:00",
-    "label": "[Tournament] 2026-11-W1 - Cash Tournament"
   }
 ]
