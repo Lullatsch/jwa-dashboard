@@ -100,7 +100,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -184,7 +184,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -567,7 +567,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 3,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -757,7 +757,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 3,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -905,7 +905,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -958,7 +958,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -1073,14 +1073,14 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
+          "display_name": "Ovinnonyx",
           "enhancement_level": 5,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
-          "rarity": "Unknown",
-          "rarity_color": "#a8b2c4",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "stat_boosts": {
             "Attack": 20.0,
             "Health": 14.0,
@@ -1416,7 +1416,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -1548,7 +1548,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 34.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -1648,7 +1648,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 5,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -1941,7 +1941,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -2070,7 +2070,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -2461,7 +2461,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 3,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 33.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -2530,7 +2530,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -2708,7 +2708,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -2792,7 +2792,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 3,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -3235,7 +3235,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -3497,7 +3497,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -4166,7 +4166,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -4658,7 +4658,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 34.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -4840,7 +4840,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 34.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -5086,7 +5086,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -5449,7 +5449,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 33.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -5668,7 +5668,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 31.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -6138,7 +6138,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -6633,7 +6633,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 29.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -6811,7 +6811,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -7178,7 +7178,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -7294,7 +7294,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -7392,7 +7392,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -7875,7 +7875,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -8042,7 +8042,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 3,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -8250,7 +8250,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 29.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -8397,7 +8397,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -8418,7 +8418,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 34.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -8814,7 +8814,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -9054,7 +9054,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 29.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -9124,7 +9124,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 32.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -9358,7 +9358,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -9701,7 +9701,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 29.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -9770,7 +9770,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -10062,7 +10062,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 34.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -10243,7 +10243,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -10280,7 +10280,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -10636,7 +10636,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 1,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -10835,7 +10835,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11146,7 +11146,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11394,7 +11394,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11494,7 +11494,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 4,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 35.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11691,7 +11691,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11807,7 +11807,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -11845,7 +11845,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -12087,7 +12087,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -12300,7 +12300,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -12663,7 +12663,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 2,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 30.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -12874,7 +12874,7 @@
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
           "enhancement_level": 0,
-          "image_path": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
           "level": 29.0,
           "omega_ability_unlocks": [],
           "omega_training_points": {},
@@ -13640,7 +13640,7 @@
       },
       "creature_id": "6080615abfbc40444afe86a400e656e5",
       "display_name": "Quetzalvexus",
-      "image_path": "",
+      "image_path": "/assets/creatures/Img_Quetzalve.png",
       "median_leaderboard_score": 6748.0,
       "median_unassigned_omega_points": null,
       "omega_ability_unlocks": [],
@@ -14283,8 +14283,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.51
         },
@@ -14300,7 +14300,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.47
         },
@@ -14396,7 +14396,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -14404,7 +14404,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.05
         },
@@ -14482,10 +14482,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -14556,7 +14556,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -14651,8 +14651,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.55
         },
@@ -14676,7 +14676,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.45
         },
@@ -14748,7 +14748,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -14772,7 +14772,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.05
         },
@@ -14812,7 +14812,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.03
         },
@@ -14850,10 +14850,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -15027,8 +15027,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.52
         },
@@ -15052,7 +15052,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.46
         },
@@ -15140,7 +15140,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.07
         },
@@ -15148,7 +15148,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -15218,10 +15218,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -15292,7 +15292,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -15403,8 +15403,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.52
         },
@@ -15420,7 +15420,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.46
         },
@@ -15508,7 +15508,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -15524,7 +15524,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -15556,7 +15556,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -15586,10 +15586,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -15739,8 +15739,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.54
         },
@@ -15772,7 +15772,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.45
         },
@@ -15852,7 +15852,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -15868,7 +15868,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -15900,7 +15900,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.03
         },
@@ -15930,10 +15930,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -16115,8 +16115,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.55
         },
@@ -16132,7 +16132,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.47
         },
@@ -16228,7 +16228,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.05
         },
@@ -16236,7 +16236,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.05
         },
@@ -16284,7 +16284,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -16322,10 +16322,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -16507,8 +16507,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.54
         },
@@ -16532,7 +16532,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.46
         },
@@ -16620,7 +16620,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.04
         },
@@ -16636,7 +16636,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -16684,7 +16684,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -16714,10 +16714,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -16907,8 +16907,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.56
         },
@@ -16924,7 +16924,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.47
         },
@@ -17020,7 +17020,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -17060,7 +17060,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.03
         },
@@ -17098,10 +17098,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -17172,7 +17172,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -17259,8 +17259,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.52
         },
@@ -17276,7 +17276,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.48
         },
@@ -17372,7 +17372,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -17388,7 +17388,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -17450,10 +17450,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -17540,7 +17540,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -17603,8 +17603,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.54
         },
@@ -17612,7 +17612,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -17724,7 +17724,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.05
         },
@@ -17732,7 +17732,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.04
         },
@@ -17804,16 +17804,16 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -17963,8 +17963,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.54
         },
@@ -17972,7 +17972,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.51
         },
@@ -18076,7 +18076,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.05
         },
@@ -18100,7 +18100,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -18170,10 +18170,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -18204,7 +18204,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -18236,7 +18236,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -18315,8 +18315,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.56
         },
@@ -18332,7 +18332,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -18436,7 +18436,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -18460,7 +18460,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -18522,10 +18522,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -18564,7 +18564,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -18604,7 +18604,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -18659,8 +18659,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.57
         },
@@ -18684,7 +18684,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.5
         },
@@ -18780,7 +18780,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.05
         },
@@ -18796,7 +18796,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -18842,10 +18842,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -18884,7 +18884,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -18916,7 +18916,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -18995,8 +18995,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.59
         },
@@ -19028,7 +19028,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.51
         },
@@ -19124,7 +19124,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.05
         },
@@ -19140,7 +19140,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -19212,7 +19212,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -19234,10 +19234,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -19276,7 +19276,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -19339,8 +19339,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.58
         },
@@ -19372,7 +19372,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.51
         },
@@ -19460,7 +19460,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.06
         },
@@ -19484,7 +19484,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.04
         },
@@ -19540,7 +19540,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -19562,10 +19562,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -19604,7 +19604,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -19683,8 +19683,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.61
         },
@@ -19716,7 +19716,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.51
         },
@@ -19812,7 +19812,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.05
         },
@@ -19828,7 +19828,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.04
         },
@@ -19884,7 +19884,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -19898,10 +19898,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -19940,7 +19940,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -19970,10 +19970,10 @@
         },
         {
           "creature_id": "8eb33f2be857f9d48b96ffc23bfdb8fb",
-          "display_name": "8eb33f2b",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Koolamimus",
+          "image_path": "/assets/creatures/Img_Koolamimu.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -20035,8 +20035,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.62
         },
@@ -20052,7 +20052,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.53
         },
@@ -20148,7 +20148,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.06
         },
@@ -20196,7 +20196,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.03
         },
@@ -20228,7 +20228,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -20250,10 +20250,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -20292,7 +20292,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -20322,10 +20322,10 @@
         },
         {
           "creature_id": "8eb33f2be857f9d48b96ffc23bfdb8fb",
-          "display_name": "8eb33f2b",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Koolamimus",
+          "image_path": "/assets/creatures/Img_Koolamimu.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -20395,8 +20395,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.61
         },
@@ -20420,7 +20420,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -20508,7 +20508,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.06
         },
@@ -20532,7 +20532,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.05
         },
@@ -20596,7 +20596,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -20618,10 +20618,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -20660,7 +20660,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -20763,8 +20763,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.63
         },
@@ -20780,7 +20780,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -20876,7 +20876,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.06
         },
@@ -20908,7 +20908,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.04
         },
@@ -20964,7 +20964,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
@@ -20978,10 +20978,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -21020,7 +21020,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -21076,7 +21076,7 @@
           "creature_id": "ac6873467c67283459cf0b8994bd986f",
           "display_name": "Aliorasuchus",
           "image_path": "/assets/creatures/Img_Aliorasuc.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         }
@@ -21107,8 +21107,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.64
         },
@@ -21140,7 +21140,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -21212,7 +21212,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.08
         },
@@ -21228,7 +21228,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.08
         },
@@ -21282,10 +21282,10 @@
         },
         {
           "creature_id": "8eb33f2be857f9d48b96ffc23bfdb8fb",
-          "display_name": "8eb33f2b",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Koolamimus",
+          "image_path": "/assets/creatures/Img_Koolamimu.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.03
         },
         {
@@ -21298,10 +21298,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.02
         },
         {
@@ -21370,10 +21370,10 @@
         },
         {
           "creature_id": "2b88a0f87fd5309418417842511ab488",
-          "display_name": "2b88a0f8",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Pelorosuchus",
+          "image_path": "/assets/creatures/Img_Pelorosu.png",
+          "rarity": "Legendary",
+          "rarity_color": "#ff4a68",
           "team_usage_rate": 0.01
         },
         {
@@ -21396,7 +21396,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -21420,7 +21420,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
@@ -21467,8 +21467,8 @@
         {
           "creature_id": "6080615abfbc40444afe86a400e656e5",
           "display_name": "Quetzalvexus",
-          "image_path": "",
-          "rarity": "",
+          "image_path": "/assets/creatures/Img_Quetzalve.png",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.65
         },
@@ -21492,7 +21492,7 @@
           "creature_id": "9ccf6f23c07255f4a877c7de9e8c5b08",
           "display_name": "Distortus Rex",
           "image_path": "/assets/creatures/Img_Tyrannoce.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.52
         },
@@ -21572,7 +21572,7 @@
           "creature_id": "f85f5564ed6dca64a935f59101dc932d",
           "display_name": "Mutadon",
           "image_path": "/assets/creatures/Img_Veloptera.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.09
         },
@@ -21604,7 +21604,7 @@
           "creature_id": "57d72c4c09f72cc44941c2e105f88479",
           "display_name": "Tyrannotor",
           "image_path": "/assets/creatures/Img_Tyrannoto.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.07
         },
@@ -21642,10 +21642,10 @@
         },
         {
           "creature_id": "8eb33f2be857f9d48b96ffc23bfdb8fb",
-          "display_name": "8eb33f2b",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Koolamimus",
+          "image_path": "/assets/creatures/Img_Koolamimu.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.03
         },
         {
@@ -21714,10 +21714,10 @@
         },
         {
           "creature_id": "fa568d545202ff3478242671585b0fe2",
-          "display_name": "fa568d54",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Ovinnonyx",
+          "image_path": "/assets/creatures/Img_Ovinnonyx.png",
+          "rarity": "Apex",
+          "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
         {
@@ -21746,10 +21746,10 @@
         },
         {
           "creature_id": "2b88a0f87fd5309418417842511ab488",
-          "display_name": "2b88a0f8",
-          "image_path": "",
-          "rarity": "",
-          "rarity_color": "#a8b2c4",
+          "display_name": "Pelorosuchus",
+          "image_path": "/assets/creatures/Img_Pelorosu.png",
+          "rarity": "Legendary",
+          "rarity_color": "#ff4a68",
           "team_usage_rate": 0.01
         },
         {
@@ -21772,7 +21772,7 @@
           "creature_id": "009fa61d4c8eac7459fab99f85c4a21b",
           "display_name": "Stomatosuchus Mattel",
           "image_path": "/assets/creatures/Img_Stomatosu.png",
-          "rarity": "",
+          "rarity": "Unique",
           "rarity_color": "#1fe06f",
           "team_usage_rate": 0.01
         },
@@ -21812,7 +21812,7 @@
           "creature_id": "433c19487521c5645b5f83c6c8dc7757",
           "display_name": "Indoraptor Mattel",
           "image_path": "/assets/creatures/Img_Indorapto3.png",
-          "rarity": "",
+          "rarity": "Apex",
           "rarity_color": "#14181f",
           "team_usage_rate": 0.01
         },
