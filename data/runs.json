@@ -1,5 +1,11 @@
 [
   {
+    "snapshot_folder": "2026-12-19_20-33-38",
+    "leaderboard_id": "749",
+    "captured_at": "2026-12-19T20:33:45.901385+00:00",
+    "label": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League"
+  },
+  {
     "snapshot_folder": "2026-12-19_11-01-33",
     "leaderboard_id": "749",
     "captured_at": "2026-12-19T11:01:40.672650+00:00",
@@ -291,12 +297,6 @@
     "snapshot_folder": "2026-11-15_12-41-00",
     "leaderboard_id": "739",
     "captured_at": "2026-11-15T12:41:06.940594+00:00",
-    "label": "[Tournament] 2026-11-W2 - DNA Tournament"
-  },
-  {
-    "snapshot_folder": "2026-11-15_02-35-33",
-    "leaderboard_id": "739",
-    "captured_at": "2026-11-15T02:35:40.735689+00:00",
     "label": "[Tournament] 2026-11-W2 - DNA Tournament"
   }
 ]
