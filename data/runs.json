@@ -1,5 +1,11 @@
 [
   {
+    "snapshot_folder": "2026-12-23_12-43-05",
+    "leaderboard_id": "749",
+    "captured_at": "2026-12-23T12:43:12.803288+00:00",
+    "label": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League"
+  },
+  {
     "snapshot_folder": "2026-12-22_22-29-06",
     "leaderboard_id": "749",
     "captured_at": "2026-12-22T22:29:13.376830+00:00",
@@ -291,12 +297,6 @@
     "snapshot_folder": "2026-11-17_01-05-30",
     "leaderboard_id": "735",
     "captured_at": "2026-11-17T01:05:36.050992+00:00",
-    "label": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League"
-  },
-  {
-    "snapshot_folder": "2026-11-16_14-01-28",
-    "leaderboard_id": "735",
-    "captured_at": "2026-11-16T14:01:34.892026+00:00",
     "label": "[Seasonal] 2026-11 - Unique Mutadon Seasonal League"
   }
 ]
