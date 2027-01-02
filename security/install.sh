@@ -5,7 +5,7 @@ if [[ $(git remote get-url origin) != *[Ll]ullatsch/jwa-dashboard.git ]]; then
   echo 'Expected the Lullatsch/jwa-dashboard repository.' >&2
   exit 1
 fi
-key=${1:-/home/operator/.ssh/lullatsch}
+key=${1:-$HOME/.ssh/lullatsch}
 [[ -f "$key" ]] || { echo 'Supply the Lullatsch SSH private-key path as argument.' >&2; exit 1; }
 git config --local user.name Lullatsch
 git config --local user.email 106073825+Lullatsch@users.noreply.github.com

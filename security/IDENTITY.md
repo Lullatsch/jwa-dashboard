@@ -37,7 +37,7 @@ The installer sets repository-local `user.name`, `user.email`,
 `user.useConfigOnly=true`, `core.hooksPath=.githooks`, an empty credential helper,
 and a pinned SSH command. It ignores user SSH configuration and agents, selects
 only the supplied key, and uses batch mode. On this host the existing key is
-`/home/operator/.ssh/lullatsch`; GitHub's SSH greeting confirms `Lullatsch`.
+`~/.ssh/lullatsch`; GitHub's SSH greeting confirms `Lullatsch`.
 This account-specific key is also used by other Lullatsch repositories; no key
 was created, copied, revoked or re-registered. This is equivalent repository-local
 account isolation rather than a new repository-exclusive SSH key/host alias.
@@ -223,3 +223,7 @@ contact GitHub Support. Old commit URLs, caches, and external clones can retain
 old objects: this change removes the private attribution from reachable public
 main history, not every previously distributed copy. Official cache guidance:
 https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors
+
+## Repository recreation
+
+The operator authorized a second history rewrite to remove private identifiers from `security/`. The baseline commit is unaffected. Later commit hashes and run links in this document refer to the previous repository.
