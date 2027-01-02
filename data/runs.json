@@ -1,5 +1,11 @@
 [
   {
+    "snapshot_folder": "2027-01-02_12-40-08",
+    "leaderboard_id": "749",
+    "captured_at": "2027-01-02T12:40:14.833552+00:00",
+    "label": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League"
+  },
+  {
     "snapshot_folder": "2027-01-01_22-54-54",
     "leaderboard_id": "749",
     "captured_at": "2027-01-01T22:55:01.141478+00:00",
@@ -291,12 +297,6 @@
     "snapshot_folder": "2026-12-05_00-13-17",
     "leaderboard_id": "749",
     "captured_at": "2026-12-05T00:13:24.197646+00:00",
-    "label": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League"
-  },
-  {
-    "snapshot_folder": "2026-12-04_14-06-27",
-    "leaderboard_id": "749",
-    "captured_at": "2026-12-04T14:06:34.022472+00:00",
     "label": "[Seasonal] 2026-12 - Omega One Arm Baryonyx Seasonal League"
   }
 ]
